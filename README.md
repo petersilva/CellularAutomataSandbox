@@ -10,7 +10,7 @@ adjustable zoom, and multi-core Conway updates for larger active areas.
 cargo run
 ```
 
-![Sample Run](Screenshot_20261231_205654.png)
+![Sample Run](Screenshot_20261231_210420.png)
 
 ## Controls
 
